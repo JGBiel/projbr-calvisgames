@@ -1,0 +1,23 @@
+<%- include ('partials/header.ejs') %>
+<body>
+    <%- include ('partials/navbar.ejs') %>
+    <div class="container">
+        <div class="card" id="form-games">
+            <div class="card-header">
+                <h3>Jogo da vez:</h3>
+            </div>
+            <div class="card-body">
+                <form method="POST" action="/saveJogos">
+                    <label for="">Título</label>
+                    <input name="title" type="text" placeholder="Título do jogo" class="form-control">
+                    <br>
+                    <label for="">Ano</label>
+                    <input name="year" type="number" placeholder="Ano do jogo" class="form-control">
+                    <br>
+                    <button class="btn btn-success">Adicionar</button>
+                </form>                
+            </div>
+        </div>
+    </div>
+</body>
+<%- include ('partials/footer.ejs') %>

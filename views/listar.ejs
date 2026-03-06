@@ -1,0 +1,17 @@
+<%- include ('partials/header.ejs') %>
+<body>
+    <h1 id="form-games">Lista de Jogos:</h1>
+    <div class="container">
+        <div class="card" id="form-games">
+            <ul>
+                <% games.forEach(game => { %>
+                    <li><%= game.id %> - <%= game.title %> - <%= game.year %></li>
+                    <form method="POST" action="/game/<%= game.id %>?_method=DELETE">
+                        <button type="submit">Excluir</button>
+                    </form>
+                <% }); %>
+            </ul>
+        </div>
+    </div>
+</body>
+<%- include ('partials/footer.ejs') %>
